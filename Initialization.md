@@ -19,18 +19,18 @@ nvidia-smi
 ```
 If a reasonable output is given to these commands, then you already have an access to CUDA as well as the NVIDIA driver and you should ignore the rest of the steps in this section.
 
-To install CUDA please follow the installation guide accessible here and preferably choose the dev(local) option: https://developer.nvidia.com/cuda-downloads 
+To install CUDA follow the installation guide accessible here and preferably *choose dev(local) option*: https://developer.nvidia.com/cuda-downloads 
 
-(For a detailed installation guide please refer to: https://docs.nvidia.com/cuda/cuda-installation-guide-linux/)
+(For a detailed installation guide refer to: https://docs.nvidia.com/cuda/cuda-installation-guide-linux/)
 
-Finish up the installation by running the following command with the correct CUDA version:
+Finish up the installation by running the following command *with the correct CUDA* version:
 ```bash
 echo "export PATH=/usr/local/cuda-12.0/bin\${PATH:+:\${PATH}}" >> ~/.bashrc
 ```
 Restart your computer and verify the installation by running the first two commands within this section.
 
 ### Docker install
-You should refrain from installing Docker Desktop as it might not work with your preferred IDE (VS Code). It is advised to uninstall it before continuing with the installation.
+You should refrain from installing Docker Desktop as it might not work with your preferred IDE (VS Code). It is advised to uninstall it before further continuing.
 
 A detailed installation is available here: https://docs.docker.com/engine/install/ubuntu/
 
@@ -57,7 +57,7 @@ As stated above the preferred Integrated Development Environment (IDE) is Visual
 
 After successfully installing and opening VSCode open the Extensions page and install the **Docker** and **Dev Container** extensions.
 
-*It is also recommended to install globally (not within isolated containers) other useful extensions which might assist in coding and development. I personally have the C/C++, C/C++ Extension Pack, Jupyter, Python, Pylance installed among several others.* 
+*It is also recommended to install globally (not within isolated containers) other useful extensions which might assist in coding and development. I personally have C/C++, C/C++ Extension Pack, Jupyter, Python, Pylance extensions installed among several others.* 
 
 # Useful links
 In this section I have collected some useful resources that could explain the used software and framework in sufficient depth.
