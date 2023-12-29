@@ -66,7 +66,7 @@ The installation of the Blendit project template is also needed. This will allow
 
 When first starting a project it is recommended you set the rendering to the GPU. First go to edit/preferences/system, and select CUDA rendering; than go to the render tab and change the render engine from EEVEE to Cycles; last change the device from CPU to GPU Compute.
 
-* It is also recommended that you install the Node Wrangler add-on in Blender. This can be done by clicking edit/preferences/Add-ons/Node_Wrangler. This will prove useful in simplifying the process of assigning textures to geometry.
+*It is also recommended that you install the Node Wrangler add-on in Blender. This can be done by clicking edit/preferences/Add-ons/Node_Wrangler. This will prove useful in simplifying the process of assigning textures to geometry.*
 
 # Useful links
 In this section I have collected some useful resources that could explain the used software and framework in sufficient depth.
