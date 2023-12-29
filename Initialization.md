@@ -59,6 +59,15 @@ After successfully installing and opening VSCode open the Extensions page and in
 
 *It is also recommended to install globally (not within isolated containers) other useful extensions which might assist in coding and development. I personally have C/C++, C/C++ Extension Pack, Jupyter, Python, Pylance extensions installed among several others.* 
 
+###Blender and necessary extensions
+The project utilizes Blender 4.0 as a tool to generate synthetic data for image recognition. Blender can be downloaded from the Ubuntu Software Store, or at the following link: https://www.blender.org/download/.
+
+The installation of the Blendit project template is also needed. This will allow for the version tracking of the blender project. The Blendit template can be installed by following the steps in the official GitHub repository: https://github.com/imaginelenses/blendit.
+
+When first starting a project it is recommended you set the rendering to the GPU. First go to edit/preferences/system, and select CUDA rendering; than go to the render tab and change the render engine from EEVEE to Cycles; last change the device from CPU to GPU Compute.
+
+*It is also recommended that you install the Node Wrangler add-on in Blender. This can be done by clicking edit/preferences/Add-ons/Node_Wrangler. This will prove useful in simplifying the process of assigning textures to geometry.
+
 # Useful links
 In this section I have collected some useful resources that could explain the used software and framework in sufficient depth.
 
